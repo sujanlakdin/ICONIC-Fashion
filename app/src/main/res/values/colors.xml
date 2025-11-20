@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 60% Primary  -->
+    <color name="primary_bg">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- 30% Secondary  -->
+    <color name="secondary_text">#212121</color>
+    <color name="gray_light">#E0E0E0</color>
+
+    <!-- 10% Accent `1   -->
+    <color name="accent_blue">#1E88E5</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="button_black">#212121</color>
+</resources>
